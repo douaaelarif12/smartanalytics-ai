@@ -45,6 +45,12 @@ Elles prouvent le rendu du profil avancé, pas un parcours authentifié complet 
 
 ![SmartAnalytics AI — heatmap de corrélation et série temporelle](docs/screenshots/advanced-insights-heatmap.png)
 
+### Parcours produit
+
+Un [parcours visuel complet](docs/PRODUCT_WALKTHROUGH.md) présente également la page d'accueil,
+les fonctionnalités, le tableau de bord, l'import d'un dataset synthétique, les analyses avancées,
+l'explorateur de données et la démonstration clairement étiquetée de l'assistant IA.
+
 ## Fonctionnalités implémentées
 
 - Inscription, connexion, déconnexion et restauration de session serveur.
