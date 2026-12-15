@@ -47,9 +47,53 @@ Elles prouvent le rendu du profil avancé, pas un parcours authentifié complet 
 
 ### Parcours produit
 
-Un [parcours visuel complet](docs/PRODUCT_WALKTHROUGH.md) présente également la page d'accueil,
-les fonctionnalités, le tableau de bord, l'import d'un dataset synthétique, les analyses avancées,
-l'explorateur de données et la démonstration clairement étiquetée de l'assistant IA.
+Les 19 captures du parcours sont visibles directement ci-dessous. Chaque image peut être ouverte en
+taille réelle. Les données affichées sont synthétiques et les aperçus publics de l'assistant IA sont
+des démonstrations scénarisées clairement identifiées.
+
+Une [présentation détaillée du parcours](docs/PRODUCT_WALKTHROUGH.md) et une
+[archive ZIP de toutes les captures](docs/downloads/SmartAnalytics-Screenshots-Complets.zip) sont
+également disponibles.
+
+| Accueil | Aperçu interactif |
+| --- | --- |
+| [![Accueil de SmartAnalytics AI](docs/screenshots/product-walkthrough/01-Accueil-SmartAnalytics.png)](docs/screenshots/product-walkthrough/01-Accueil-SmartAnalytics.png) | [![Aperçu interactif du produit](docs/screenshots/product-walkthrough/02-Apercu-interactif.png)](docs/screenshots/product-walkthrough/02-Apercu-interactif.png) |
+
+| Fonctionnalités | Assistant IA — démonstration |
+| --- | --- |
+| [![Fonctionnalités principales](docs/screenshots/product-walkthrough/03-Fonctionnalites.png)](docs/screenshots/product-walkthrough/03-Fonctionnalites.png) | [![Aperçu scénarisé de l'assistant IA](docs/screenshots/product-walkthrough/04-Assistant-IA-demo.png)](docs/screenshots/product-walkthrough/04-Assistant-IA-demo.png) |
+
+| Tableau de bord | Import et profil du dataset |
+| --- | --- |
+| [![Tableau de bord analytique](docs/screenshots/product-walkthrough/05-Tableau-de-bord.png)](docs/screenshots/product-walkthrough/05-Tableau-de-bord.png) | [![Import et profil d'un dataset synthétique](docs/screenshots/product-walkthrough/06-Import-et-profil-dataset.png)](docs/screenshots/product-walkthrough/06-Import-et-profil-dataset.png) |
+
+| Analyses avancées | Explorateur de données |
+| --- | --- |
+| [![Analyses avancées](docs/screenshots/product-walkthrough/07-Analyses-avancees.png)](docs/screenshots/product-walkthrough/07-Analyses-avancees.png) | [![Explorateur de données](docs/screenshots/product-walkthrough/08-Explorateur-de-donnees.png)](docs/screenshots/product-walkthrough/08-Explorateur-de-donnees.png) |
+
+| Comment ça marche | Assistant IA — croissance |
+| --- | --- |
+| [![Fonctionnement en trois étapes](docs/screenshots/product-walkthrough/09-Comment-ca-marche.png)](docs/screenshots/product-walkthrough/09-Comment-ca-marche.png) | [![Assistant IA sur la croissance des revenus](docs/screenshots/product-walkthrough/10-Assistant-IA-croissance.png)](docs/screenshots/product-walkthrough/10-Assistant-IA-croissance.png) |
+
+| Assistant IA — trimestre | Appel à l'action |
+| --- | --- |
+| [![Assistant IA sur le dernier trimestre](docs/screenshots/product-walkthrough/11-Assistant-IA-trimestre.png)](docs/screenshots/product-walkthrough/11-Assistant-IA-trimestre.png) | [![Appel à l'action de la page d'accueil](docs/screenshots/product-walkthrough/12-Appel-a-action.png)](docs/screenshots/product-walkthrough/12-Appel-a-action.png) |
+
+| Connexion | Inscription |
+| --- | --- |
+| [![Écran de connexion](docs/screenshots/product-walkthrough/13-Connexion.png)](docs/screenshots/product-walkthrough/13-Connexion.png) | [![Écran d'inscription](docs/screenshots/product-walkthrough/14-Inscription.png)](docs/screenshots/product-walkthrough/14-Inscription.png) |
+
+| Détails du tableau de bord | Profils statistiques |
+| --- | --- |
+| [![Détails du tableau de bord](docs/screenshots/product-walkthrough/15-Details-dashboard.png)](docs/screenshots/product-walkthrough/15-Details-dashboard.png) | [![Profils statistiques](docs/screenshots/product-walkthrough/16-Profils-statistiques.png)](docs/screenshots/product-walkthrough/16-Profils-statistiques.png) |
+
+| Corrélation de Pearson | Configuration agrégée |
+| --- | --- |
+| [![Corrélation de Pearson](docs/screenshots/product-walkthrough/17-Correlation-Pearson.png)](docs/screenshots/product-walkthrough/17-Correlation-Pearson.png) | [![Configuration d'une analyse agrégée](docs/screenshots/product-walkthrough/18-Configuration-agregee.png)](docs/screenshots/product-walkthrough/18-Configuration-agregee.png) |
+
+### Assistant IA — analyse d'un dataset
+
+[![Assistant analytique SmartAnalytics AI](docs/screenshots/product-walkthrough/19-Assistant-IA-analyse.png)](docs/screenshots/product-walkthrough/19-Assistant-IA-analyse.png)
 
 ## Fonctionnalités implémentées
 
